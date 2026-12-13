@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse our full collection of Dharmavaram Silk Sarees — Bridal, Festive, Everyday and New Arrivals. Filter by category, color and price." />
+  <title>Collections – Aura Silks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo" aria-label="Aura Silks home">
+      <span class="nav-logo-name">Aura Silks</span>
+      <span class="nav-logo-tagline"><span class="silk-dot-pure"></span>Pure Silk · <span class="silk-dot-semi"></span>Semi Silk · Dharmavaram</span>
+    </a>
+    <div class="nav-overlay" aria-hidden="true"></div>
+    <ul class="nav-menu" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalog.html">Collections</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html" class="nav-cart" aria-label="View cart">
+        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-badge" style="display:none">0</span>
+      </a>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Catalog Hero -->
+<header class="catalog-hero">
+  <div class="container">
+    <p class="section-label" style="color: rgba(255,255,255,0.6); text-align:center;">Dharmavaram, Andhra Pradesh</p>
+    <h1>Our Silk Collection</h1>
+    <p>16 handwoven sarees — Pure Silk &amp; Semi Silk, from wedding grandeur to everyday elegance</p>
+  </div>
+</header>
+
+<!-- Filter Bar -->
+<div class="filter-bar" role="search" aria-label="Filter sarees">
+  <div class="container">
+    <!-- Silk Type row -->
+    <div class="filter-silk-row" role="group" aria-label="Filter by silk type">
+      <span class="filter-silk-label">Silk Type</span>
+      <button class="filter-silk active" data-silk="All">All Silk</button>
+      <button class="filter-silk" data-silk="Pure Silk">
+        <span class="filter-silk-dot filter-silk-dot--pure"></span>Pure Silk
+      </button>
+      <button class="filter-silk" data-silk="Semi Silk">
+        <span class="filter-silk-dot filter-silk-dot--semi"></span>Semi Silk
+      </button>
+    </div>
+    <!-- Category row -->
+    <div class="filter-row">
+      <div class="filter-cats" role="group" aria-label="Filter by category">
+        <button class="filter-cat active" data-cat="All">All (16)</button>
+        <button class="filter-cat" data-cat="Bridal">Bridal</button>
+        <button class="filter-cat" data-cat="Festive">Festive</button>
+        <button class="filter-cat" data-cat="Casual">Everyday</button>
+        <button class="filter-cat" data-cat="New Arrivals">New Arrivals</button>
+      </div>
+      <div class="filter-selects">
+        <div class="filter-search-wrap">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input type="search" id="filter-search" placeholder="Search sarees…" aria-label="Search sarees" />
+        </div>
+        <div class="filter-select-wrap">
+          <select id="filter-color" aria-label="Filter by color">
+            <option value="all">All Colors</option>
+            <option value="red">Red / Crimson</option>
+            <option value="purple">Purple / Violet</option>
+            <option value="yellow">Yellow / Saffron</option>
+            <option value="green">Green / Emerald</option>
+            <option value="blue">Blue / Navy</option>
+            <option value="pink">Pink / Rose</option>
+            <option value="white">Ivory / White</option>
+          </select>
+        </div>
+        <div class="filter-select-wrap">
+          <select id="filter-price" aria-label="Filter by price range">
+            <option value="all">All Prices</option>
+            <option value="0-10000">Under ₹10,000</option>
+            <option value="10000-20000">₹10,000 – ₹20,000</option>
+            <option value="20000-35000">₹20,000 – ₹35,000</option>
+            <option value="35000-9999999">Above ₹35,000</option>
+          </select>
+        </div>
+        <div class="filter-select-wrap">
+          <select id="filter-sort" aria-label="Sort products">
+            <option value="default">Sort: Default</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+            <option value="newest">New Arrivals First</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Product Grid -->
+<main class="section" id="catalog-main">
+  <div class="container">
+    <div class="catalog-meta">
+      <p id="result-count" aria-live="polite">12 sarees found</p>
+    </div>
+    <div id="product-grid" class="product-grid" aria-label="Product listing">
+      <!-- Rendered by catalog.js -->
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-name">Aura Silks</div>
+        <p class="footer-brand-desc">Handwoven silk sarees from Andhra Pradesh. Authentic, GI-tagged, crafted since 1842.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://wa.me/919876543210" aria-label="WhatsApp"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="catalog.html">All Sarees</a></li>
+          <li><a href="catalog.html">Bridal</a></li>
+          <li><a href="catalog.html">Festive</a></li>
+          <li><a href="catalog.html">Everyday</a></li>
+          <li><a href="catalog.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.5a16 16 0 0 0 5.6 5.6l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 15.19z"/></svg>
+          <span>+91 98765 43210</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Dharmavaram, AP – 515671</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Aura Silks. All rights reserved.</p>
+      <p>Handcrafted in Andhra Pradesh, India</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp float -->
+<a class="whatsapp-float" href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20enquire%20about%20your%20sarees." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="26" height="26" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get("cat");
+    if (cat) {
+      const btn = document.querySelector(`.filter-cat[data-cat="${cat}"]`);
+      if (btn) {
+        document.querySelectorAll(".filter-cat").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        applyFilters();
+      }
+    }
+  });
+</script>
+</body>
+</html>

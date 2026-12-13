@@ -1,0 +1,44 @@
+:root {
+  --gold: #C9A227;
+  --gold-light: #E8C55A;
+  --gold-dark: #A07C18;
+  --maroon: #7B1D1D;
+  --maroon-light: #A83232;
+  --maroon-dark: #560F0F;
+  --ivory: #FDF8F0;
+  --charcoal: #1C1C1C;
+  --charcoal-light: #3D3D3D;
+  --bg: #FAF7F2;
+  --bg-alt: #F3EDE0;
+  --text-muted: #6B6361;
+  --border: #E5D9C2;
+  --white: #FFFFFF;
+
+  --shadow-sm: 0 2px 8px rgba(28, 14, 0, 0.08);
+  --shadow-md: 0 8px 24px rgba(28, 14, 0, 0.12);
+  --shadow-lg: 0 20px 48px rgba(28, 14, 0, 0.18);
+  --shadow-gold: 0 4px 20px rgba(201, 162, 39, 0.3);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --transition: 0.28s ease;
+  --transition-slow: 0.5s ease;
+
+  --navbar-height: 80px;
+  --container-max: 1240px;
+  --section-pad: 80px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --navbar-height: 60px;
+    --section-pad: 52px;
+  }
+}
